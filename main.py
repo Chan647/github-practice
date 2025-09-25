@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 from tkinter import *
 from tkinter.filedialog import *
 
@@ -41,3 +42,13 @@ text_area.grid(sticky= N+E+S+W)
 
 window.config(menu=menu)
 window.mainloop()
+=======
+import random
+
+num = int(input("원하는 횟수 입력 : "))
+
+for i in range(num) :
+    lotto = random.sample(list(range(1,46)),6)
+    lotto.sort()
+    print(lotto)
+>>>>>>> a3c4350dcc92af57655af9da4556c1628a337ec3
